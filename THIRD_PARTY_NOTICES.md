@@ -6,7 +6,9 @@ AndroidX/Compose, Gson, ZXing, JourneyApps ZXing Android Embedded, MPAndroidChar
 
 ## Lebensmittel-Datenbank
 
-Max Rubner-Institut (2025): Bundeslebensmittelschlüssel (BLS), Version 4.0 – Deutsche Nährstoffdatenbank. Quelle: https://blsdb.de/ und https://blsdb.de/assets/uploads/BLS_4_0_2025_DE.zip . Lizenz: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Die App enthält eine aus den veröffentlichten Daten erzeugte, ausgewählte, in JSON überführte und komprimierte Teilrepräsentation mit 7.140 Lebensmitteln. Fehlend/nicht berichtet und Null können im bisherigen App-Datenmodell nicht vollständig unterschieden werden. Keine amtliche App, keine medizinische Diagnose. App-Informationen sind fachliche eigene Aufbereitung und nicht Teil des originalen BLS.
+Max Rubner-Institut (2025): Bundeslebensmittelschlüssel (BLS), Version 4.0 – Deutsche Nährstoffdatenbank. Quelle: https://blsdb.de/ und https://blsdb.de/assets/uploads/BLS_4_0_2025_DE.zip . Lizenz: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Die App enthält die in JSON konvertierten und komprimierten Daten mit 7.140 Lebensmitteln und 138 Komponenten, einschließlich Originalstatus, Herkunft und Referenz je Komponente. Wiederkehrende Texte sind dedupliziert. Positive Werte sowie echte numerische Nullen sind unverändert, andere Statusarten bleiben ohne Zahlenwert. Keine Rundung, Interpolation oder Änderung der ursprünglichen Einheiten. Die App rechnet nur Vitamin B6 zur Anzeige und Berechnung einheitlich von µg in mg um; historische Snapshots bleiben unverändert. Keine amtliche App, keine medizinische Diagnose. App-Informationen sind fachliche eigene Aufbereitung und nicht Teil des originalen BLS.
+
+Historischer Vorabtest 79: ausgewählte JSON-Teilrepräsentation; fehlende Werte und Null noch nicht vollständig getrennt. Ab 80 gilt die oben beschriebene vollständige Statusrepräsentation.
 
 Mitgelieferte Hinweise aus Laufzeitartefakten:
 
